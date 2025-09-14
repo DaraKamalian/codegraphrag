@@ -1,0 +1,647 @@
+Connected to Neo4j database successfully
+Using existing collection: code_chunks
+Connected to ChromaDB successfully
+Connected to Neo4j database successfully
+Using existing collection: code_chunks
+Connected to ChromaDB successfully
+All database connections initialized successfully
+ * Serving Flask app 'app'
+ * Debug mode: on
+2025-09-09 20:32:12,644 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5001
+ * Running on http://192.168.0.58:5001
+2025-09-09 20:32:12,644 - INFO - [33mPress CTRL+C to quit[0m
+2025-09-09 20:32:12,644 - INFO -  * Restarting with stat
+2025-09-09 20:32:13,853 - WARNING -  * Debugger is active!
+2025-09-09 20:32:13,864 - INFO -  * Debugger PIN: 451-697-917
+2025-09-09 20:32:25,479 - INFO - 127.0.0.1 - - [09/Sep/2025 20:32:25] "GET /api/health HTTP/1.1" 200 -
+2025-09-09 20:32:25,483 - INFO - 127.0.0.1 - - [09/Sep/2025 20:32:25] "[31m[1mPOST /api/upload HTTP/1.1[0m" 400 -
+2025-09-09 20:32:25,485 - INFO - 127.0.0.1 - - [09/Sep/2025 20:32:25] "[31m[1mPOST /api/upload HTTP/1.1[0m" 400 -
+2025-09-09 20:32:25,488 - INFO - Processing ZIP file: /var/folders/yw/gk81ssrs5935g01d0zspkkzc0000gn/T/tmp4eyfcd9x/test_project.zip
+2025-09-09 20:32:25,488 - INFO - Extracted ZIP to: /var/folders/yw/gk81ssrs5935g01d0zspkkzc0000gn/T/codegraphrag_dfm03ure
+2025-09-09 20:32:25,489 - INFO - Found 2 code files
+2025-09-09 20:32:25,489 - INFO - Processing file: /var/folders/yw/gk81ssrs5935g01d0zspkkzc0000gn/T/codegraphrag_dfm03ure/utils.js
+2025-09-09 20:32:25,490 - INFO - Parsed 2 chunks from /var/folders/yw/gk81ssrs5935g01d0zspkkzc0000gn/T/codegraphrag_dfm03ure/utils.js
+2025-09-09 20:32:26,117 - INFO - HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+2025-09-09 20:32:26,614 - INFO - HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+2025-09-09 20:32:26,617 - INFO - Generated 2 embeddings
+2025-09-09 20:32:26,812 - INFO - Stored 2 embeddings in ChromaDB
+2025-09-09 20:32:26,858 - WARNING - Received notification from DBMS server: {severity: WARNING} {code: Neo.ClientNotification.Statement.FeatureDeprecationWarning} {category: DEPRECATION} {title: This feature is deprecated and will be removed in future versions.} {description: The query used a deprecated function. ('id' has been replaced by 'elementId or consider using an application-generated id')} {position: line: 3, column: 29, offset: 75} for query: '\n            MATCH (f:File {path: $file_path})\n            MATCH (n) WHERE id(n) = $node_id\n            MERGE (f)-[r:CONTAINS]->(n)\n            SET r.start_line = $start_line,\n                r.end_line = $end_line\n            '
+2025-09-09 20:32:26,871 - WARNING - Received notification from DBMS server: {severity: WARNING} {code: Neo.ClientNotification.Statement.FeatureDeprecationWarning} {category: DEPRECATION} {title: This feature is deprecated and will be removed in future versions.} {description: The query used a deprecated function. ('id' has been replaced by 'elementId or consider using an application-generated id')} {position: line: 3, column: 29, offset: 75} for query: '\n            MATCH (f:File {path: $file_path})\n            MATCH (n) WHERE id(n) = $node_id\n            MERGE (f)-[r:CONTAINS]->(n)\n            SET r.start_line = $start_line,\n                r.end_line = $end_line\n            '
+2025-09-09 20:32:26,876 - INFO - Built graph with 2 nodes and 0 relationships
+2025-09-09 20:32:26,876 - INFO - Processing file: /var/folders/yw/gk81ssrs5935g01d0zspkkzc0000gn/T/codegraphrag_dfm03ure/calculator.js
+2025-09-09 20:32:26,883 - INFO - Parsed 9 chunks from /var/folders/yw/gk81ssrs5935g01d0zspkkzc0000gn/T/codegraphrag_dfm03ure/calculator.js
+2025-09-09 20:32:27,230 - INFO - HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+2025-09-09 20:32:27,499 - INFO - HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+2025-09-09 20:32:27,955 - INFO - HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+2025-09-09 20:32:28,365 - INFO - HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+2025-09-09 20:32:28,775 - INFO - HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+2025-09-09 20:32:29,081 - INFO - HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+2025-09-09 20:32:29,543 - INFO - HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+2025-09-09 20:32:29,900 - INFO - HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+2025-09-09 20:32:30,141 - INFO - HTTP Request: POST https://api.openai.com/v1/embeddings "HTTP/1.1 200 OK"
+2025-09-09 20:32:30,310 - INFO - Generated 9 embeddings
+2025-09-09 20:32:30,602 - INFO - Stored 9 embeddings in ChromaDB
+2025-09-09 20:32:30,648 - WARNING - Received notification from DBMS server: {severity: WARNING} {code: Neo.ClientNotification.Statement.FeatureDeprecationWarning} {category: DEPRECATION} {title: This feature is deprecated and will be removed in future versions.} {description: The query used a deprecated function. ('id' has been replaced by 'elementId or consider using an application-generated id')} {position: line: 3, column: 29, offset: 75} for query: '\n            MATCH (f:File {path: $file_path})\n            MATCH (n) WHERE id(n) = $node_id\n            MERGE (f)-[r:CONTAINS]->(n)\n            SET r.start_line = $start_line,\n                r.end_line = $end_line\n            '
+2025-09-09 20:32:30,657 - WARNING - Received notification from DBMS server: {severity: WARNING} {code: Neo.ClientNotification.Statement.FeatureDeprecationWarning} {category: DEPRECATION} {title: This feature is deprecated and will be removed in future versions.} {description: The query used a deprecated function. ('id' has been replaced by 'elementId or consider using an application-generated id')} {position: line: 3, column: 29, offset: 75} for query: '\n            MATCH (f:File {path: $file_path})\n            MATCH (n) WHERE id(n) = $node_id\n            MERGE (f)-[r:CONTAINS]->(n)\n            SET r.start_line = $start_line,\n                r.end_line = $end_line\n            '
+2025-09-09 20:32:30,671 - WARNING - Received notification from DBMS server: {severity: WARNING} {code: Neo.ClientNotification.Statement.FeatureDeprecationWarning} {category: DEPRECATION} {title: This feature is deprecated and will be removed in future versions.} {description: The query used a deprecated function. ('id' has been replaced by 'elementId or consider using an application-generated id')} {position: line: 3, column: 29, offset: 75} for query: '\n            MATCH (f:File {path: $file_path})\n            MATCH (n) WHERE id(n) = $node_id\n            MERGE (f)-[r:CONTAINS]->(n)\n            SET r.start_line = $start_line,\n                r.end_line = $end_line\n            '
+2025-09-09 20:32:30,682 - WARNING - Received notification from DBMS server: {severity: WARNING} {code: Neo.ClientNotification.Statement.FeatureDeprecationWarning} {category: DEPRECATION} {title: This feature is deprecated and will be removed in future versions.} {description: The query used a deprecated function. ('id' has been replaced by 'elementId or consider using an application-generated id')} {position: line: 3, column: 29, offset: 75} for query: '\n            MATCH (f:File {path: $file_path})\n            MATCH (n) WHERE id(n) = $node_id\n            MERGE (f)-[r:CONTAINS]->(n)\n            SET r.start_line = $start_line,\n                r.end_line = $end_line\n            '
+2025-09-09 20:32:30,694 - WARNING - Received notification from DBMS server: {severity: WARNING} {code: Neo.ClientNotification.Statement.FeatureDeprecationWarning} {category: DEPRECATION} {title: This feature is deprecated and will be removed in future versions.} {description: The query used a deprecated function. ('id' has been replaced by 'elementId or consider using an application-generated id')} {position: line: 3, column: 29, offset: 75} for query: '\n            MATCH (f:File {path: $file_path})\n            MATCH (n) WHERE id(n) = $node_id\n            MERGE (f)-[r:CONTAINS]->(n)\n            SET r.start_line = $start_line,\n                r.end_line = $end_line\n            '
+2025-09-09 20:32:30,706 - WARNING - Received notification from DBMS server: {severity: WARNING} {code: Neo.ClientNotification.Statement.FeatureDeprecationWarning} {category: DEPRECATION} {title: This feature is deprecated and will be removed in future versions.} {description: The query used a deprecated function. ('id' has been replaced by 'elementId or consider using an application-generated id')} {position: line: 3, column: 29, offset: 75} for query: '\n            MATCH (f:File {path: $file_path})\n            MATCH (n) WHERE id(n) = $node_id\n            MERGE (f)-[r:CONTAINS]->(n)\n            SET r.start_line = $start_line,\n                r.end_line = $end_line\n            '
+2025-09-09 20:32:30,719 - WARNING - Received notification from DBMS server: {severity: WARNING} {code: Neo.ClientNotification.Statement.FeatureDeprecationWarning} {category: DEPRECATION} {title: This feature is deprecated and will be removed in future versions.} {description: The query used a deprecated function. ('id' has been replaced by 'elementId or consider using an application-generated id')} {position: line: 3, column: 29, offset: 75} for query: '\n            MATCH (f:File {path: $file_path})\n            MATCH (n) WHERE id(n) = $node_id\n            MERGE (f)-[r:CONTAINS]->(n)\n            SET r.start_line = $start_line,\n                r.end_line = $end_line\n            '
+2025-09-09 20:32:30,731 - WARNING - Received notification from DBMS server: {severity: WARNING} {code: Neo.ClientNotification.Statement.FeatureDeprecationWarning} {category: DEPRECATION} {title: This feature is deprecated and will be removed in future versions.} {description: The query used a deprecated function. ('id' has been replaced by 'elementId or consider using an application-generated id')} {position: line: 3, column: 29, offset: 75} for query: '\n            MATCH (f:File {path: $file_path})\n            MATCH (n) WHERE id(n) = $node_id\n            MERGE (f)-[r:CONTAINS]->(n)\n            SET r.start_line = $start_line,\n                r.end_line = $end_line\n            '
+2025-09-09 20:32:30,741 - WARNING - Received notification from DBMS server: {severity: WARNING} {code: Neo.ClientNotification.Statement.FeatureDeprecationWarning} {category: DEPRECATION} {title: This feature is deprecated and will be removed in future versions.} {description: The query used a deprecated function. ('id' has been replaced by 'elementId or consider using an application-generated id')} {position: line: 3, column: 29, offset: 75} for query: '\n            MATCH (f:File {path: $file_path})\n            MATCH (n) WHERE id(n) = $node_id\n            MERGE (f)-[r:CONTAINS]->(n)\n            SET r.start_line = $start_line,\n                r.end_line = $end_line\n            '
+2025-09-09 20:32:30,741 - INFO - Built graph with 9 nodes and 0 relationships
+2025-09-09 20:32:30,741 - INFO - Cleaned up extracted directory: /var/folders/yw/gk81ssrs5935g01d0zspkkzc0000gn/T/codegraphrag_dfm03ure
+2025-09-09 20:32:30,742 - INFO - 127.0.0.1 - - [09/Sep/2025 20:32:30] "POST /api/upload HTTP/1.1" 200 -
+2025-09-09 20:32:30,748 - INFO - 127.0.0.1 - - [09/Sep/2025 20:32:30] "GET /api/project/project_84ec0524/stats HTTP/1.1" 200 -
+2025-09-09 20:35:16,089 - INFO -  * Detected change in '/Users/dara/Desktop/codegraphrag/backend/php_parser.py', reloading
+Connected to Neo4j database successfully
+Using existing collection: code_chunks
+Connected to ChromaDB successfully
+Connected to Neo4j database successfully
+Using existing collection: code_chunks
+Connected to ChromaDB successfully
+All database connections initialized successfully
+Added 2 documents to ChromaDB
+Building graph for file: /var/folders/yw/gk81ssrs5935g01d0zspkkzc0000gn/T/codegraphrag_dfm03ure/utils.js
+Created 2 nodes and 0 relationships
+Added 9 documents to ChromaDB
+Building graph for file: /var/folders/yw/gk81ssrs5935g01d0zspkkzc0000gn/T/codegraphrag_dfm03ure/calculator.js
+Created 9 nodes and 0 relationships
+2025-09-09 20:35:16,461 - INFO -  * Restarting with stat
+2025-09-09 20:35:17,629 - WARNING -  * Debugger is active!
+2025-09-09 20:35:17,639 - INFO -  * Debugger PIN: 451-697-917
+2025-09-09 20:35:35,284 - INFO -  * Detected change in '/Users/dara/Desktop/codegraphrag/backend/php_parser.py', reloading
+Connected to Neo4j database successfully
+Using existing collection: code_chunks
+Connected to ChromaDB successfully
+Connected to Neo4j database successfully
+Using existing collection: code_chunks
+Connected to ChromaDB successfully
+All database connections initialized successfully
+2025-09-09 20:35:35,978 - INFO -  * Restarting with stat
+2025-09-09 20:35:37,191 - WARNING -  * Debugger is active!
+2025-09-09 20:35:37,200 - INFO -  * Debugger PIN: 451-697-917
+2025-09-09 20:36:43,438 - INFO -  * Detected change in '/Users/dara/Desktop/codegraphrag/backend/graph_pipeline.py', reloading
+Connected to Neo4j database successfully
+Using existing collection: code_chunks
+Connected to ChromaDB successfully
+Connected to Neo4j database successfully
+Using existing collection: code_chunks
+Connected to ChromaDB successfully
+All database connections initialized successfully
+2025-09-09 20:36:43,895 - INFO -  * Restarting with stat
+2025-09-09 20:36:45,242 - WARNING -  * Debugger is active!
+2025-09-09 20:36:45,254 - INFO -  * Debugger PIN: 451-697-917
+2025-09-09 20:36:55,530 - INFO -  * Detected change in '/Users/dara/Desktop/codegraphrag/backend/graph_pipeline.py', reloading
+Connected to Neo4j database successfully
+Using existing collection: code_chunks
+Connected to ChromaDB successfully
+Connected to Neo4j database successfully
+Using existing collection: code_chunks
+Connected to ChromaDB successfully
+All database connections initialized successfully
+2025-09-09 20:36:56,075 - INFO -  * Restarting with stat
+2025-09-09 20:36:57,275 - WARNING -  * Debugger is active!
+2025-09-09 20:36:57,284 - INFO -  * Debugger PIN: 451-697-917
+2025-09-09 20:38:19,050 - INFO -  * Detected change in '/Users/dara/Desktop/codegraphrag/backend/php_parser.py', reloading
+Connected to Neo4j database successfully
+Using existing collection: code_chunks
+Connected to ChromaDB successfully
+Connected to Neo4j database successfully
+Using existing collection: code_chunks
+Connected to ChromaDB successfully
+All database connections initialized successfully
+2025-09-09 20:38:19,597 - INFO -  * Restarting with stat
+2025-09-09 20:38:20,785 - WARNING -  * Debugger is active!
+2025-09-09 20:38:20,795 - INFO -  * Debugger PIN: 451-697-917
+2025-09-09 20:38:26,009 - INFO -  * Detected change in '/Users/dara/Desktop/codegraphrag/backend/php_parser.py', reloading
+Connected to Neo4j database successfully
+Using existing collection: code_chunks
+Connected to ChromaDB successfully
+Connected to Neo4j database successfully
+Using existing collection: code_chunks
+Connected to ChromaDB successfully
+All database connections initialized successfully
+2025-09-09 20:38:26,596 - INFO -  * Restarting with stat
+2025-09-09 20:38:27,789 - WARNING -  * Debugger is active!
+2025-09-09 20:38:27,798 - INFO -  * Debugger PIN: 451-697-917
+2025-09-09 20:38:32,985 - INFO -  * Detected change in '/Users/dara/Desktop/codegraphrag/backend/php_parser.py', reloading
+Connected to Neo4j database successfully
+Using existing collection: code_chunks
+Connected to ChromaDB successfully
+Connected to Neo4j database successfully
+Using existing collection: code_chunks
+Connected to ChromaDB successfully
+All database connections initialized successfully
+2025-09-09 20:38:33,581 - INFO -  * Restarting with stat
+2025-09-09 20:38:34,796 - WARNING -  * Debugger is active!
+2025-09-09 20:38:34,805 - INFO -  * Debugger PIN: 451-697-917
+2025-09-09 20:38:47,260 - INFO -  * Detected change in '/Users/dara/Desktop/codegraphrag/backend/php_parser.py', reloading
+Connected to Neo4j database successfully
+Using existing collection: code_chunks
+Connected to ChromaDB successfully
+Connected to Neo4j database successfully
+Using existing collection: code_chunks
+Connected to ChromaDB successfully
+All database connections initialized successfully
+2025-09-09 20:38:47,607 - INFO -  * Restarting with stat
+2025-09-09 20:38:48,792 - WARNING -  * Debugger is active!
+2025-09-09 20:38:48,802 - INFO -  * Debugger PIN: 451-697-917
+2025-09-09 20:39:05,412 - INFO -  * Detected change in '/Users/dara/Desktop/codegraphrag/backend/php_parser.py', reloading
+Connected to Neo4j database successfully
+Using existing collection: code_chunks
+Connected to ChromaDB successfully
+Connected to Neo4j database successfully
+Using existing collection: code_chunks
+Connected to ChromaDB successfully
+All database connections initialized successfully
+2025-09-09 20:39:06,127 - INFO -  * Restarting with stat
+2025-09-09 20:39:07,345 - WARNING -  * Debugger is active!
+2025-09-09 20:39:07,354 - INFO -  * Debugger PIN: 451-697-917
+2025-09-09 20:44:07,565 - INFO -  * Detected change in '/Users/dara/Desktop/codegraphrag/backend/cypher_translator.py', reloading
+Connected to Neo4j database successfully
+Using existing collection: code_chunks
+Connected to ChromaDB successfully
+Connected to Neo4j database successfully
+Using existing collection: code_chunks
+Connected to ChromaDB successfully
+All database connections initialized successfully
+2025-09-09 20:44:07,839 - INFO -  * Restarting with stat
+2025-09-09 20:44:09,036 - WARNING -  * Debugger is active!
+2025-09-09 20:44:09,046 - INFO -  * Debugger PIN: 451-697-917
+2025-09-09 20:44:16,351 - INFO -  * Detected change in '/Users/dara/Desktop/codegraphrag/backend/cypher_translator.py', reloading
+Connected to Neo4j database successfully
+Using existing collection: code_chunks
+Connected to ChromaDB successfully
+Connected to Neo4j database successfully
+Using existing collection: code_chunks
+Connected to ChromaDB successfully
+All database connections initialized successfully
+2025-09-09 20:44:16,883 - INFO -  * Restarting with stat
+2025-09-09 20:44:18,089 - WARNING -  * Debugger is active!
+2025-09-09 20:44:18,099 - INFO -  * Debugger PIN: 451-697-917
+2025-09-09 20:44:26,378 - INFO -  * Detected change in '/Users/dara/Desktop/codegraphrag/backend/cypher_translator.py', reloading
+Connected to Neo4j database successfully
+Using existing collection: code_chunks
+Connected to ChromaDB successfully
+Connected to Neo4j database successfully
+Using existing collection: code_chunks
+Connected to ChromaDB successfully
+All database connections initialized successfully
+2025-09-09 20:44:26,883 - INFO -  * Restarting with stat
+2025-09-09 20:44:28,049 - WARNING -  * Debugger is active!
+2025-09-09 20:44:28,059 - INFO -  * Debugger PIN: 451-697-917
+2025-09-09 20:44:35,326 - INFO -  * Detected change in '/Users/dara/Desktop/codegraphrag/backend/cypher_translator.py', reloading
+Connected to Neo4j database successfully
+Using existing collection: code_chunks
+Connected to ChromaDB successfully
+Connected to Neo4j database successfully
+Using existing collection: code_chunks
+Connected to ChromaDB successfully
+All database connections initialized successfully
+2025-09-09 20:44:35,827 - INFO -  * Restarting with stat
+2025-09-09 20:44:37,042 - WARNING -  * Debugger is active!
+2025-09-09 20:44:37,051 - INFO -  * Debugger PIN: 451-697-917
+2025-09-09 20:44:55,735 - INFO -  * Detected change in '/Users/dara/Desktop/codegraphrag/backend/cypher_translator.py', reloading
+Connected to Neo4j database successfully
+Using existing collection: code_chunks
+Connected to ChromaDB successfully
+Connected to Neo4j database successfully
+Using existing collection: code_chunks
+Connected to ChromaDB successfully
+All database connections initialized successfully
+2025-09-09 20:44:56,411 - INFO -  * Restarting with stat
+2025-09-09 20:44:57,594 - WARNING -  * Debugger is active!
+2025-09-09 20:44:57,604 - INFO -  * Debugger PIN: 451-697-917
+2025-09-09 20:45:05,927 - INFO -  * Detected change in '/Users/dara/Desktop/codegraphrag/backend/cypher_translator.py', reloading
+Connected to Neo4j database successfully
+Using existing collection: code_chunks
+Connected to ChromaDB successfully
+Connected to Neo4j database successfully
+Using existing collection: code_chunks
+Connected to ChromaDB successfully
+All database connections initialized successfully
+2025-09-09 20:45:06,381 - INFO -  * Restarting with stat
+2025-09-09 20:45:07,557 - WARNING -  * Debugger is active!
+2025-09-09 20:45:07,567 - INFO -  * Debugger PIN: 451-697-917
+2025-09-09 20:45:34,538 - INFO -  * Detected change in '/Users/dara/Desktop/codegraphrag/backend/cypher_translator.py', reloading
+Connected to Neo4j database successfully
+Using existing collection: code_chunks
+Connected to ChromaDB successfully
+Connected to Neo4j database successfully
+Using existing collection: code_chunks
+Connected to ChromaDB successfully
+All database connections initialized successfully
+2025-09-09 20:45:34,974 - INFO -  * Restarting with stat
+2025-09-09 20:45:36,144 - WARNING -  * Debugger is active!
+2025-09-09 20:45:36,153 - INFO -  * Debugger PIN: 451-697-917
+2025-09-09 20:45:39,277 - INFO -  * Detected change in '/Users/dara/Desktop/codegraphrag/backend/cypher_translator.py', reloading
+Connected to Neo4j database successfully
+Using existing collection: code_chunks
+Connected to ChromaDB successfully
+Connected to Neo4j database successfully
+Using existing collection: code_chunks
+Connected to ChromaDB successfully
+All database connections initialized successfully
+2025-09-09 20:45:39,911 - INFO -  * Restarting with stat
+2025-09-09 20:45:41,086 - WARNING -  * Debugger is active!
+2025-09-09 20:45:41,096 - INFO -  * Debugger PIN: 451-697-917
+2025-09-09 20:45:43,201 - INFO -  * Detected change in '/Users/dara/Desktop/codegraphrag/backend/cypher_translator.py', reloading
+Connected to Neo4j database successfully
+Using existing collection: code_chunks
+Connected to ChromaDB successfully
+Connected to Neo4j database successfully
+Using existing collection: code_chunks
+Connected to ChromaDB successfully
+All database connections initialized successfully
+2025-09-09 20:45:43,844 - INFO -  * Restarting with stat
+2025-09-09 20:45:45,013 - WARNING -  * Debugger is active!
+2025-09-09 20:45:45,022 - INFO -  * Debugger PIN: 451-697-917
+2025-09-09 20:45:46,091 - INFO -  * Detected change in '/Users/dara/Desktop/codegraphrag/backend/cypher_translator.py', reloading
+Connected to Neo4j database successfully
+Using existing collection: code_chunks
+Connected to ChromaDB successfully
+Connected to Neo4j database successfully
+Using existing collection: code_chunks
+Connected to ChromaDB successfully
+All database connections initialized successfully
+2025-09-09 20:45:46,758 - INFO -  * Restarting with stat
+2025-09-09 20:45:47,940 - WARNING -  * Debugger is active!
+2025-09-09 20:45:47,950 - INFO -  * Debugger PIN: 451-697-917
+2025-09-09 20:57:26,746 - INFO -  * Detected change in '/Users/dara/Desktop/codegraphrag/backend/app.py', reloading
+Connected to Neo4j database successfully
+Using existing collection: code_chunks
+Connected to ChromaDB successfully
+Connected to Neo4j database successfully
+Using existing collection: code_chunks
+Connected to ChromaDB successfully
+All database connections initialized successfully
+2025-09-09 20:57:27,429 - INFO -  * Restarting with stat
+2025-09-09 20:57:28,981 - INFO - OpenAI client initialized successfully
+2025-09-09 20:57:28,993 - WARNING -  * Debugger is active!
+2025-09-09 20:57:29,004 - INFO -  * Debugger PIN: 451-697-917
+2025-09-09 20:57:59,101 - INFO -  * Detected change in '/Users/dara/Desktop/codegraphrag/backend/app.py', reloading
+Connected to Neo4j database successfully
+Using existing collection: code_chunks
+Connected to ChromaDB successfully
+Connected to Neo4j database successfully
+Using existing collection: code_chunks
+Connected to ChromaDB successfully
+All database connections initialized successfully
+2025-09-09 20:57:59,433 - INFO -  * Restarting with stat
+2025-09-09 20:58:00,627 - INFO - OpenAI client initialized successfully
+2025-09-09 20:58:00,637 - WARNING -  * Debugger is active!
+2025-09-09 20:58:00,647 - INFO -  * Debugger PIN: 451-697-917
+2025-09-09 21:00:55,248 - INFO -  * Detected change in '/Users/dara/Desktop/codegraphrag/backend/app.py', reloading
+Connected to Neo4j database successfully
+Using existing collection: code_chunks
+Connected to ChromaDB successfully
+Connected to Neo4j database successfully
+Using existing collection: code_chunks
+Connected to ChromaDB successfully
+All database connections initialized successfully
+2025-09-09 21:00:55,877 - INFO -  * Restarting with stat
+2025-09-09 21:00:57,106 - INFO - OpenAI client initialized successfully
+2025-09-09 21:00:57,116 - WARNING -  * Debugger is active!
+2025-09-09 21:00:57,125 - INFO -  * Debugger PIN: 451-697-917
+2025-09-09 21:01:12,779 - INFO -  * Detected change in '/Users/dara/Desktop/codegraphrag/backend/app.py', reloading
+Connected to Neo4j database successfully
+Using existing collection: code_chunks
+Connected to ChromaDB successfully
+Connected to Neo4j database successfully
+Using existing collection: code_chunks
+Connected to ChromaDB successfully
+All database connections initialized successfully
+2025-09-09 21:01:13,072 - INFO -  * Restarting with stat
+2025-09-09 21:01:14,246 - INFO - OpenAI client initialized successfully
+2025-09-09 21:01:14,256 - WARNING -  * Debugger is active!
+2025-09-09 21:01:14,266 - INFO -  * Debugger PIN: 451-697-917
+2025-09-09 21:01:55,810 - INFO -  * Detected change in '/Users/dara/Desktop/codegraphrag/backend/documentation_generator.py', reloading
+Connected to Neo4j database successfully
+Using existing collection: code_chunks
+Connected to ChromaDB successfully
+Connected to Neo4j database successfully
+Using existing collection: code_chunks
+Connected to ChromaDB successfully
+All database connections initialized successfully
+2025-09-09 21:01:56,531 - INFO -  * Restarting with stat
+2025-09-09 21:01:57,695 - INFO - OpenAI client initialized successfully
+2025-09-09 21:01:57,703 - WARNING -  * Debugger is active!
+2025-09-09 21:01:57,713 - INFO -  * Debugger PIN: 451-697-917
+2025-09-09 21:02:17,531 - INFO -  * Detected change in '/Users/dara/Desktop/codegraphrag/backend/documentation_generator.py', reloading
+Connected to Neo4j database successfully
+Using existing collection: code_chunks
+Connected to ChromaDB successfully
+Connected to Neo4j database successfully
+Using existing collection: code_chunks
+Connected to ChromaDB successfully
+All database connections initialized successfully
+2025-09-09 21:02:18,180 - INFO -  * Restarting with stat
+2025-09-09 21:02:19,383 - INFO - OpenAI client initialized successfully
+2025-09-09 21:02:19,392 - WARNING -  * Debugger is active!
+2025-09-09 21:02:19,401 - INFO -  * Debugger PIN: 451-697-917
+2025-09-09 21:02:41,217 - INFO -  * Detected change in '/Users/dara/Desktop/codegraphrag/backend/documentation_generator.py', reloading
+Connected to Neo4j database successfully
+Using existing collection: code_chunks
+Connected to ChromaDB successfully
+Connected to Neo4j database successfully
+Using existing collection: code_chunks
+Connected to ChromaDB successfully
+All database connections initialized successfully
+2025-09-09 21:02:41,909 - INFO -  * Restarting with stat
+2025-09-09 21:02:43,125 - INFO - OpenAI client initialized successfully
+2025-09-09 21:02:43,135 - WARNING -  * Debugger is active!
+2025-09-09 21:02:43,145 - INFO -  * Debugger PIN: 451-697-917
+2025-09-09 21:03:16,428 - INFO -  * Detected change in '/Users/dara/Desktop/codegraphrag/backend/documentation_generator.py', reloading
+Connected to Neo4j database successfully
+Using existing collection: code_chunks
+Connected to ChromaDB successfully
+Connected to Neo4j database successfully
+Using existing collection: code_chunks
+Connected to ChromaDB successfully
+All database connections initialized successfully
+2025-09-09 21:03:16,698 - INFO -  * Restarting with stat
+2025-09-09 21:03:17,867 - INFO - OpenAI client initialized successfully
+2025-09-09 21:03:17,876 - WARNING -  * Debugger is active!
+2025-09-09 21:03:17,886 - INFO -  * Debugger PIN: 451-697-917
+2025-09-09 21:03:29,306 - INFO -  * Detected change in '/Users/dara/Desktop/codegraphrag/backend/documentation_generator.py', reloading
+Connected to Neo4j database successfully
+Using existing collection: code_chunks
+Connected to ChromaDB successfully
+Connected to Neo4j database successfully
+Using existing collection: code_chunks
+Connected to ChromaDB successfully
+All database connections initialized successfully
+2025-09-09 21:03:29,686 - INFO -  * Restarting with stat
+2025-09-09 21:03:30,883 - INFO - OpenAI client initialized successfully
+2025-09-09 21:03:30,892 - WARNING -  * Debugger is active!
+2025-09-09 21:03:30,901 - INFO -  * Debugger PIN: 451-697-917
+2025-09-09 21:03:49,565 - INFO -  * Detected change in '/Users/dara/Desktop/codegraphrag/backend/documentation_generator.py', reloading
+Connected to Neo4j database successfully
+Using existing collection: code_chunks
+Connected to ChromaDB successfully
+Connected to Neo4j database successfully
+Using existing collection: code_chunks
+Connected to ChromaDB successfully
+All database connections initialized successfully
+2025-09-09 21:03:50,229 - INFO -  * Restarting with stat
+2025-09-09 21:03:51,420 - INFO - OpenAI client initialized successfully
+2025-09-09 21:03:51,430 - WARNING -  * Debugger is active!
+2025-09-09 21:03:51,439 - INFO -  * Debugger PIN: 451-697-917
+2025-09-09 21:07:25,843 - INFO -  * Detected change in '/Users/dara/Desktop/codegraphrag/backend/test_end_to_end.py', reloading
+Connected to Neo4j database successfully
+Using existing collection: code_chunks
+Connected to ChromaDB successfully
+Connected to Neo4j database successfully
+Using existing collection: code_chunks
+Connected to ChromaDB successfully
+All database connections initialized successfully
+2025-09-09 21:07:26,301 - INFO -  * Restarting with stat
+2025-09-09 21:07:27,515 - INFO - OpenAI client initialized successfully
+2025-09-09 21:07:27,527 - WARNING -  * Debugger is active!
+2025-09-09 21:07:27,537 - INFO -  * Debugger PIN: 451-697-917
+2025-09-09 21:07:37,924 - INFO -  * Detected change in '/Users/dara/Desktop/codegraphrag/backend/test_end_to_end.py', reloading
+Connected to Neo4j database successfully
+Using existing collection: code_chunks
+Connected to ChromaDB successfully
+Connected to Neo4j database successfully
+Using existing collection: code_chunks
+Connected to ChromaDB successfully
+All database connections initialized successfully
+2025-09-09 21:07:38,337 - INFO -  * Restarting with stat
+2025-09-09 21:07:39,553 - INFO - OpenAI client initialized successfully
+2025-09-09 21:07:39,564 - WARNING -  * Debugger is active!
+2025-09-09 21:07:39,574 - INFO -  * Debugger PIN: 451-697-917
+2025-09-09 21:08:56,931 - INFO -  * Detected change in '/Users/dara/Desktop/codegraphrag/backend/graph_pipeline.py', reloading
+Connected to Neo4j database successfully
+Using existing collection: code_chunks
+Connected to ChromaDB successfully
+Connected to Neo4j database successfully
+Using existing collection: code_chunks
+Connected to ChromaDB successfully
+All database connections initialized successfully
+2025-09-09 21:08:57,366 - INFO -  * Restarting with stat
+2025-09-09 21:08:58,565 - INFO - OpenAI client initialized successfully
+2025-09-09 21:08:58,574 - WARNING -  * Debugger is active!
+2025-09-09 21:08:58,583 - INFO -  * Debugger PIN: 451-697-917
+2025-09-09 21:14:22,455 - INFO -  * Detected change in '/Users/dara/Desktop/codegraphrag/backend/graph_pipeline.py', reloading
+Connected to Neo4j database successfully
+Using existing collection: code_chunks
+Connected to ChromaDB successfully
+Connected to Neo4j database successfully
+Using existing collection: code_chunks
+Connected to ChromaDB successfully
+All database connections initialized successfully
+2025-09-09 21:14:22,945 - INFO -  * Restarting with stat
+2025-09-09 21:14:24,205 - INFO - OpenAI client initialized successfully
+2025-09-09 21:14:24,214 - WARNING -  * Debugger is active!
+2025-09-09 21:14:24,224 - INFO -  * Debugger PIN: 451-697-917
+2025-09-09 21:15:41,309 - INFO -  * Detected change in '/Users/dara/Desktop/codegraphrag/backend/graph_pipeline.py', reloading
+Connected to Neo4j database successfully
+Using existing collection: code_chunks
+Connected to ChromaDB successfully
+Connected to Neo4j database successfully
+Using existing collection: code_chunks
+Connected to ChromaDB successfully
+All database connections initialized successfully
+2025-09-09 21:15:41,972 - INFO -  * Restarting with stat
+2025-09-09 21:15:43,187 - INFO - OpenAI client initialized successfully
+2025-09-09 21:15:43,197 - WARNING -  * Debugger is active!
+2025-09-09 21:15:43,207 - INFO -  * Debugger PIN: 451-697-917
+2025-09-09 21:15:58,878 - INFO -  * Detected change in '/Users/dara/Desktop/codegraphrag/backend/neo4j_schema.py', reloading
+Connected to Neo4j database successfully
+Using existing collection: code_chunks
+Connected to ChromaDB successfully
+Connected to Neo4j database successfully
+Using existing collection: code_chunks
+Connected to ChromaDB successfully
+All database connections initialized successfully
+2025-09-09 21:15:59,581 - INFO -  * Restarting with stat
+2025-09-09 21:16:00,809 - INFO - OpenAI client initialized successfully
+2025-09-09 21:16:00,818 - WARNING -  * Debugger is active!
+2025-09-09 21:16:00,828 - INFO -  * Debugger PIN: 451-697-917
+2025-09-09 21:17:18,715 - INFO -  * Detected change in '/Users/dara/Desktop/codegraphrag/backend/neo4j_schema.py', reloading
+Connected to Neo4j database successfully
+Using existing collection: code_chunks
+Connected to ChromaDB successfully
+Connected to Neo4j database successfully
+Using existing collection: code_chunks
+Connected to ChromaDB successfully
+All database connections initialized successfully
+2025-09-09 21:17:19,083 - INFO -  * Restarting with stat
+2025-09-09 21:17:20,568 - INFO - OpenAI client initialized successfully
+2025-09-09 21:17:20,578 - WARNING -  * Debugger is active!
+2025-09-09 21:17:20,589 - INFO -  * Debugger PIN: 451-697-917
+2025-09-09 21:17:38,309 - INFO -  * Detected change in '/Users/dara/Desktop/codegraphrag/backend/neo4j_schema.py', reloading
+Connected to Neo4j database successfully
+Using existing collection: code_chunks
+Connected to ChromaDB successfully
+Connected to Neo4j database successfully
+Using existing collection: code_chunks
+Connected to ChromaDB successfully
+All database connections initialized successfully
+2025-09-09 21:17:39,030 - INFO -  * Restarting with stat
+2025-09-09 21:17:40,216 - INFO - OpenAI client initialized successfully
+2025-09-09 21:17:40,225 - WARNING -  * Debugger is active!
+2025-09-09 21:17:40,235 - INFO -  * Debugger PIN: 451-697-917
+2025-09-09 21:19:32,212 - INFO -  * Detected change in '/Users/dara/Desktop/codegraphrag/backend/test_end_to_end.py', reloading
+Connected to Neo4j database successfully
+Using existing collection: code_chunks
+Connected to ChromaDB successfully
+Connected to Neo4j database successfully
+Using existing collection: code_chunks
+Connected to ChromaDB successfully
+All database connections initialized successfully
+2025-09-09 21:19:32,790 - INFO -  * Restarting with stat
+2025-09-09 21:19:34,009 - INFO - OpenAI client initialized successfully
+2025-09-09 21:19:34,018 - WARNING -  * Debugger is active!
+2025-09-09 21:19:34,028 - INFO -  * Debugger PIN: 451-697-917
+2025-09-09 21:23:04,395 - INFO -  * Detected change in '/Users/dara/Desktop/codegraphrag/backend/test_chat_functionality.py', reloading
+Connected to Neo4j database successfully
+Using existing collection: code_chunks
+Connected to ChromaDB successfully
+Connected to Neo4j database successfully
+Using existing collection: code_chunks
+Connected to ChromaDB successfully
+All database connections initialized successfully
+2025-09-09 21:23:04,864 - INFO -  * Restarting with stat
+2025-09-09 21:23:06,069 - INFO - OpenAI client initialized successfully
+2025-09-09 21:23:06,078 - WARNING -  * Debugger is active!
+2025-09-09 21:23:06,087 - INFO -  * Debugger PIN: 451-697-917
+2025-09-09 21:23:11,307 - INFO -  * Detected change in '/Users/dara/Desktop/codegraphrag/backend/test_chat_functionality.py', reloading
+Connected to Neo4j database successfully
+Using existing collection: code_chunks
+Connected to ChromaDB successfully
+Connected to Neo4j database successfully
+Using existing collection: code_chunks
+Connected to ChromaDB successfully
+All database connections initialized successfully
+2025-09-09 21:23:11,881 - INFO -  * Restarting with stat
+2025-09-09 21:23:13,055 - INFO - OpenAI client initialized successfully
+2025-09-09 21:23:13,063 - WARNING -  * Debugger is active!
+2025-09-09 21:23:13,072 - INFO -  * Debugger PIN: 451-697-917
+2025-09-09 21:27:31,878 - INFO -  * Detected change in '/Users/dara/Desktop/codegraphrag/backend/test_chat_functionality_fast.py', reloading
+Connected to Neo4j database successfully
+Using existing collection: code_chunks
+Connected to ChromaDB successfully
+Connected to Neo4j database successfully
+Using existing collection: code_chunks
+Connected to ChromaDB successfully
+All database connections initialized successfully
+2025-09-09 21:27:32,538 - INFO -  * Restarting with stat
+2025-09-09 21:27:34,014 - INFO - OpenAI client initialized successfully
+2025-09-09 21:27:34,025 - WARNING -  * Debugger is active!
+2025-09-09 21:27:34,034 - INFO -  * Debugger PIN: 451-697-917
+2025-09-09 21:27:42,319 - INFO -  * Detected change in '/Users/dara/Desktop/codegraphrag/backend/test_chat_functionality_fast.py', reloading
+Connected to Neo4j database successfully
+Using existing collection: code_chunks
+Connected to ChromaDB successfully
+Connected to Neo4j database successfully
+Using existing collection: code_chunks
+Connected to ChromaDB successfully
+All database connections initialized successfully
+2025-09-09 21:27:42,854 - INFO -  * Restarting with stat
+2025-09-09 21:27:44,060 - INFO - OpenAI client initialized successfully
+2025-09-09 21:27:44,071 - WARNING -  * Debugger is active!
+2025-09-09 21:27:44,080 - INFO -  * Debugger PIN: 451-697-917
+2025-09-09 21:27:51,393 - INFO -  * Detected change in '/Users/dara/Desktop/codegraphrag/backend/test_chat_functionality_fast.py', reloading
+Connected to Neo4j database successfully
+Using existing collection: code_chunks
+Connected to ChromaDB successfully
+Connected to Neo4j database successfully
+Using existing collection: code_chunks
+Connected to ChromaDB successfully
+All database connections initialized successfully
+2025-09-09 21:27:51,909 - INFO -  * Restarting with stat
+2025-09-09 21:27:53,127 - INFO - OpenAI client initialized successfully
+2025-09-09 21:27:53,138 - WARNING -  * Debugger is active!
+2025-09-09 21:27:53,148 - INFO -  * Debugger PIN: 451-697-917
+2025-09-09 21:32:52,980 - INFO -  * Detected change in '/Users/dara/Desktop/codegraphrag/backend/test_documentation_generation.py', reloading
+Connected to Neo4j database successfully
+Using existing collection: code_chunks
+Connected to ChromaDB successfully
+Connected to Neo4j database successfully
+Using existing collection: code_chunks
+Connected to ChromaDB successfully
+All database connections initialized successfully
+2025-09-09 21:32:53,455 - INFO -  * Restarting with stat
+2025-09-09 21:32:54,680 - INFO - OpenAI client initialized successfully
+2025-09-09 21:32:54,689 - WARNING -  * Debugger is active!
+2025-09-09 21:32:54,699 - INFO -  * Debugger PIN: 451-697-917
+2025-09-09 21:33:18,667 - INFO -  * Detected change in '/Users/dara/Desktop/codegraphrag/backend/test_documentation_generation.py', reloading
+Connected to Neo4j database successfully
+Using existing collection: code_chunks
+Connected to ChromaDB successfully
+Connected to Neo4j database successfully
+Using existing collection: code_chunks
+Connected to ChromaDB successfully
+All database connections initialized successfully
+2025-09-09 21:33:19,072 - INFO -  * Restarting with stat
+2025-09-09 21:33:20,259 - INFO - OpenAI client initialized successfully
+2025-09-09 21:33:20,270 - WARNING -  * Debugger is active!
+2025-09-09 21:33:20,279 - INFO -  * Debugger PIN: 451-697-917
+2025-09-09 21:34:07,911 - INFO -  * Detected change in '/Users/dara/Desktop/codegraphrag/backend/test_documentation_generation.py', reloading
+Connected to Neo4j database successfully
+Using existing collection: code_chunks
+Connected to ChromaDB successfully
+Connected to Neo4j database successfully
+Using existing collection: code_chunks
+Connected to ChromaDB successfully
+All database connections initialized successfully
+2025-09-09 21:34:08,346 - INFO -  * Restarting with stat
+2025-09-09 21:34:09,550 - INFO - OpenAI client initialized successfully
+2025-09-09 21:34:09,559 - WARNING -  * Debugger is active!
+2025-09-09 21:34:09,568 - INFO -  * Debugger PIN: 451-697-917
+2025-09-09 21:34:52,241 - INFO -  * Detected change in '/Users/dara/Desktop/codegraphrag/backend/test_documentation_generation.py', reloading
+Connected to Neo4j database successfully
+Using existing collection: code_chunks
+Connected to ChromaDB successfully
+Connected to Neo4j database successfully
+Using existing collection: code_chunks
+Connected to ChromaDB successfully
+All database connections initialized successfully
+2025-09-09 21:34:52,807 - INFO -  * Restarting with stat
+2025-09-09 21:34:53,987 - INFO - OpenAI client initialized successfully
+2025-09-09 21:34:53,995 - WARNING -  * Debugger is active!
+2025-09-09 21:34:54,004 - INFO -  * Debugger PIN: 451-697-917
+2025-09-09 21:41:06,379 - INFO -  * Detected change in '/Users/dara/Desktop/codegraphrag/backend/app.py', reloading
+Connected to Neo4j database successfully
+Using existing collection: code_chunks
+Connected to ChromaDB successfully
+Connected to Neo4j database successfully
+Using existing collection: code_chunks
+Connected to ChromaDB successfully
+All database connections initialized successfully
+2025-09-09 21:41:07,111 - INFO -  * Restarting with stat
+2025-09-09 21:41:08,308 - INFO - OpenAI client initialized successfully
+2025-09-09 21:41:08,325 - INFO - OpenAI client initialized successfully
+2025-09-09 21:41:08,334 - WARNING -  * Debugger is active!
+2025-09-09 21:41:08,344 - INFO -  * Debugger PIN: 451-697-917
+2025-09-09 21:41:15,618 - INFO -  * Detected change in '/Users/dara/Desktop/codegraphrag/backend/app.py', reloading
+Connected to Neo4j database successfully
+Using existing collection: code_chunks
+Connected to ChromaDB successfully
+Connected to Neo4j database successfully
+Using existing collection: code_chunks
+Connected to ChromaDB successfully
+All database connections initialized successfully
+2025-09-09 21:41:16,113 - INFO -  * Restarting with stat
+2025-09-09 21:41:17,322 - INFO - OpenAI client initialized successfully
+2025-09-09 21:41:17,340 - INFO - OpenAI client initialized successfully
+2025-09-09 21:41:17,348 - WARNING -  * Debugger is active!
+2025-09-09 21:41:17,358 - INFO -  * Debugger PIN: 451-697-917
+2025-09-09 21:50:45,507 - INFO -  * Detected change in '/Users/dara/Desktop/codegraphrag/backend/app.py', reloading
+Connected to Neo4j database successfully
+Using existing collection: code_chunks
+Connected to ChromaDB successfully
+Connected to Neo4j database successfully
+Using existing collection: code_chunks
+Connected to ChromaDB successfully
+All database connections initialized successfully
+2025-09-09 21:50:45,962 - INFO -  * Restarting with stat
+  File "/Users/dara/Desktop/codegraphrag/backend/app.py", line 185
+    from enhanced_documentation_generator import EnhancedDocumentationGenerator
+SyntaxError: expected 'except' or 'finally' block
